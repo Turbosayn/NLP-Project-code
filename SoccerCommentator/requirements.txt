@@ -1,0 +1,15 @@
+streamlit
+gTTS
+openai
+litellm
+langchain-core
+langchain-openai
+SPARQLWrapper
+torch
+transformers
+av
+Pillow
+opencv-python
+# --- New, Required Libraries ---
+ultralytics
+wikipedia-api
